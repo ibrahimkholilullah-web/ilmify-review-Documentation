@@ -246,3 +246,18 @@ figcaption{padding:10px 13px;border-top:1px solid var(--line);font-size:12px;col
   h1,h2,h3,b,strong,a{color:#000}
   .callout,table,figure{break-inside:avoid}
 }
+
+.arrival-gallery{display:grid;grid-template-columns:1fr;gap:18px;margin:20px 0 28px}.arrival-gallery figure{margin:0}.arrival-gallery figcaption{padding:10px 13px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+
+.arrival-points{margin:8px 0 2px;padding-left:20px}.arrival-points li{margin:5px 0}.arrival-steps{padding-left:24px}.arrival-steps li{padding-left:3px;margin:9px 0}
+
+
+.testimonial-gallery{display:grid;grid-template-columns:1fr;gap:22px;margin:20px 0 30px}.testimonial-gallery figure{margin:0}.testimonial-gallery figcaption{padding:14px 16px;color:var(--text);font-size:14px}.testimonial-gallery figcaption strong{display:block;color:var(--title);font-family:var(--font-heading);font-size:16px;margin-bottom:7px}.testimonial-points{margin:7px 0 0;padding-left:20px}.testimonial-points li{margin:7px 0;line-height:1.55}
+
+
+.video-carousel-gallery{display:grid;grid-template-columns:1fr;gap:22px;margin:20px 0 30px}.video-carousel-gallery figure{margin:0}.video-carousel-gallery figcaption{padding:14px 16px;color:var(--text);font-size:14px}.video-carousel-gallery figcaption strong{display:block;color:var(--title);font-family:var(--font-heading);font-size:16px;margin-bottom:7px}.video-carousel-points{margin:7px 0 0;padding-left:20px}.video-carousel-points li{margin:7px 0;line-height:1.55}
+
+
+.floating-review-gallery{display:block;margin:20px 0 30px}.floating-review-gallery figure{display:block;margin:0 0 22px}.floating-review-gallery figure img{height:auto;min-height:0;object-fit:contain;object-position:top;background:var(--bg)}.floating-review-gallery figcaption{padding:14px 16px;color:var(--text);font-size:14px;border-left:0;border-top:1px solid var(--line)}.floating-review-gallery figcaption strong{display:block;color:var(--title);font-family:var(--font-heading);font-size:16px;margin-bottom:7px}.floating-review-points{margin:7px 0 0;padding-left:20px}.floating-review-points li{margin:7px 0;line-height:1.55}
+
