@@ -261,3 +261,6 @@ figcaption{padding:10px 13px;border-top:1px solid var(--line);font-size:12px;col
 
 .floating-review-gallery{display:block;margin:20px 0 30px}.floating-review-gallery figure{display:block;margin:0 0 22px}.floating-review-gallery figure img{height:auto;min-height:0;object-fit:contain;object-position:top;background:var(--bg)}.floating-review-gallery figcaption{padding:14px 16px;color:var(--text);font-size:14px;border-left:0;border-top:1px solid var(--line)}.floating-review-gallery figcaption strong{display:block;color:var(--title);font-family:var(--font-heading);font-size:16px;margin-bottom:7px}.floating-review-points{margin:7px 0 0;padding-left:20px}.floating-review-points li{margin:7px 0;line-height:1.55}
 
+
+.customer-grid-gallery{display:block;margin:20px 0 30px}.customer-grid-gallery figure{display:block;margin:0 0 22px}.customer-grid-gallery figure img{height:auto;min-height:0;object-fit:contain;object-position:top;background:var(--bg)}.customer-grid-gallery figcaption{padding:14px 16px;color:var(--text);font-size:14px;border-top:1px solid var(--line)}.customer-grid-gallery figcaption strong{display:block;color:var(--title);font-family:var(--font-heading);font-size:16px;margin-bottom:7px}.customer-grid-points{margin:7px 0 0;padding-left:20px}.customer-grid-points li{margin:7px 0;line-height:1.55}
+
